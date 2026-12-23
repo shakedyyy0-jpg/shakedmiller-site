@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang=en dir=ltr>
+<head>
+<meta charset=utf-8>
+<meta name=viewport content="width=device-width,initial-scale=1">
+<title>Shaked Miller</title>
+<meta name=description content="Shaked Miller – new music, shows, mailing list.">
+<meta property=og:title content="Shaked Miller">
+<meta property=og:image content="https://shakedmiller.com/assets/hero-wide.jpg">
+<meta name=theme-color content="#4A3426">
+<link rel=alternate hreflang=en href="https://shakedmiller.com/">
+<link rel=alternate hreflang=he href="https://shakedmiller.com/he/">
+<link rel=preload href="assets/rubik.woff2" as=font type=font/woff2 crossorigin>
+<link rel=stylesheet href="assets/style.css">
+<style>.hero{background-image:url(assets/hero-mobile.jpg)}@media (min-width:800px){.hero{background-image:url(assets/hero-wide.jpg)}}</style>
+</head>
+<body>
+<header class=hero>
+<h1 class=name>SHA<br>KED<br>MIL<br>LER</h1>
+<nav class=tog aria-label="Language"><b>EN</b><a href="he/" hreflang=he lang=he>עב</a></nav>
+<a class=btn href="#music">Listen now ↓</a>
+</header>
+<main>
+<section id=music><h2>New music</h2>
+<div class=c2l data-src="https://open.spotify.com/embed/artist/7Ax3QEFi6NXeuiAB025OaQ?utm_source=generator&amp;theme=0"><img src="assets/thumb.jpg" alt="" loading=lazy><button class=btn type=button>Load Spotify player</button><small>Spotify will receive your data when you load the player.</small></div>
+</section>
+<section id=shows><h2>Shows</h2><p>New dates coming soon.</p></section>
+<section id=support><h2>Support</h2><p>Like what I do? Keep the music independent.</p><a class=btn href="https://ko-fi.com/shakedmiller" target=_blank rel=noopener>Support me on Ko-fi</a></section>
+<!-- hidden until mailing-list tool + consent text (Amiti) are ready
+<section id=list><h2>Mailing list</h2><p>New songs, shows, merch drops. No spam.</p>
+<form onsubmit="return false"><label class=sr for=email>Email</label><input id=email type=email name=email placeholder="your@email.com" autocomplete=email required><button class=btn type=submit>Sign me up</button></form>
+<small>You'll get a confirmation email first. Unsubscribe anytime.</small></section>
+-->
+<section id=follow><h2>Follow</h2><a class=soc href="https://www.instagram.com/shakedmiller/" target=_blank rel=noopener lang=en>Instagram</a><a class=soc href="https://www.tiktok.com/@shaked.miller4" target=_blank rel=noopener lang=en>TikTok</a><a class=soc href="https://open.spotify.com/artist/7Ax3QEFi6NXeuiAB025OaQ" target=_blank rel=noopener lang=en>Spotify</a><a class=soc href="https://youtube.com/@ShakedMillerMusic" target=_blank rel=noopener lang=en>YouTube</a></section>
+</main>
+<footer><a href="impressum.html" lang=de>Impressum</a><a href="datenschutz.html" lang=de>Datenschutz / Privacy</a><span dir=ltr>© 2026 Shaked Miller</span></footer>
+<script>document.querySelectorAll(".c2l button").forEach(b=>b.onclick=()=>{const d=b.parentNode,f=document.createElement("iframe");f.title="Spotify";f.src=d.dataset.src;f.height=352;f.allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture";d.replaceWith(f)})</script>
+</body>
+</html>
